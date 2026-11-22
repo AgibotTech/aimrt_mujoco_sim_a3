@@ -1,0 +1,153 @@
+tools/generate_models.py
+  s_cc78a9ce6fe6e4::t_b29662fb3a0d30 221-231
+  s_cc78a9ce6fe6e4::t_8208f26cc1c34d 27-29,33,183-185
+  s_cc78a9ce6fe6e4::t_5c6a0da1d0fbc2 258
+tests/models.py
+  s_cc78a9ce6fe6e4::t_b29662fb3a0d30 67,89,91-99
+  s_cc78a9ce6fe6e4::t_66ee9e69e07306 71-73
+  s_cc78a9ce6fe6e4::t_8208f26cc1c34d 76
+  s_cc78a9ce6fe6e4::t_32f943253c4f9f 90
+  s_cc78a9ce6fe6e4::t_0f6dbca06116bc 68-70,74-75
+src/models/bin/cfg/model/a3/robot.xml
+  s_cc78a9ce6fe6e4::t_b29662fb3a0d30 531-534
+  s_cc78a9ce6fe6e4::t_8208f26cc1c34d 387-389,394-396
+  s_cc78a9ce6fe6e4::t_23e37e7828260d 204,215,283,291,355,363,381-382,403-404,409-410
+src/models/bin/cfg/model/a3_ultra/robot.xml
+  s_cc78a9ce6fe6e4::t_23e37e7828260d 455,466,534,542,606,614,632-633,654-655,660-661
+  s_cc78a9ce6fe6e4::t_b29662fb3a0d30 794-797
+  s_cc78a9ce6fe6e4::t_8208f26cc1c34d 638-640,645-647
+docs/ASSETS.md
+  s_cc78a9ce6fe6e4::t_8208f26cc1c34d 19-20
+tools/closed_chain.py
+  s_cc78a9ce6fe6e4::t_23e37e7828260d 62,88-89
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "0.16.0",
+  "base_commit_sha": "55e48ccf4877fd0a0634ec9b067dd9792626fc65",
+  "prompts": {},
+  "sessions": {
+    "s_cc78a9ce6fe6e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a201c5-21dc-7b40-9628-46d28d2cdd22",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhangyi <zhangyi_1357@sjtu.edu.cn>",
+      "custom_attributes": {
+        "tlab.token_usage.cache_read_tokens": "126168448",
+        "tlab.token_usage.input_tokens": "1413177",
+        "tlab.session_started_at": "2026-11-22T10:01:30Z",
+        "tlab.token_usage.output_tokens": "295943",
+        "tlab.token_usage.cache_creation_tokens": "0"
+      }
+    }
+  },
+  "changes": [
+    {
+      "old_path": "docs/ASSETS.md",
+      "new_path": "docs/ASSETS.md",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/models/bin/cfg/model/a3/robot.xml",
+      "new_path": "src/models/bin/cfg/model/a3/robot.xml",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 22
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 18
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/models/bin/cfg/model/a3_ultra/robot.xml",
+      "new_path": "src/models/bin/cfg/model/a3_ultra/robot.xml",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 22
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 18
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "tests/models.py",
+      "new_path": "tests/models.py",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 21
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "tools/closed_chain.py",
+      "new_path": "tools/closed_chain.py",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "tools/generate_models.py",
+      "new_path": "tools/generate_models.py",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 19
+          }
+        ]
+      },
+      "deletions": {
+        "human": 8,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 4
+          }
+        ]
+      }
+    }
+  ]
+}
