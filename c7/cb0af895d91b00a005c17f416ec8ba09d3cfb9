@@ -1,0 +1,1873 @@
+src/module/mujoco_sim_module/publisher/touch_sensor_publisher.cc
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 100
+  s_cc78a9ce6fe6e4::t_a9f5ad95aadcbb 121,175
+src/module/mujoco_sim_module/mujoco_sim_module.h
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 30
+  s_cc78a9ce6fe6e4::t_b5b520a8dc1293 14,31,85
+tests/models.py
+  s_cc78a9ce6fe6e4::t_f2cf6786c890fd 35-42,44-51,53,55-61,63-66
+  s_cc78a9ce6fe6e4::t_8b547b5baf3c0c 67,79-83
+  s_cc78a9ce6fe6e4::t_f0580458942237 147,162-180
+  s_cc78a9ce6fe6e4::t_c0272523af6406 32-34
+  s_cc78a9ce6fe6e4::t_9315746fffe4b3 211-216,225
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 2,228,231-232
+  s_cc78a9ce6fe6e4::t_9c4c886f537b18 1,5-31,89-90,92-96,115-116,120-121,127-128,205,226-227,229-230,233-236,241-242
+  s_cc78a9ce6fe6e4::t_4e14fe20430ba8 68-73,75-78
+  s_cc78a9ce6fe6e4::t_074c1d6a44c1ed 84-88
+  s_cc78a9ce6fe6e4::t_89ce690158e769 217,219-223
+  s_cc78a9ce6fe6e4::t_b014d82cd36c04 91,97-106,108-109,111-114,117-119,122-126,129-141,143-146,148-155,157-161,185,187-189,201,204
+  s_cc78a9ce6fe6e4::t_ca9c057f894437 237
+  s_cc78a9ce6fe6e4::t_986585318ec538 3-4,43,52,54,62,74,107,110,142,156,181-184,186,190-200,202-203,206-210,218,224,238-240
+src/module/mujoco_sim_module/CMakeLists.txt
+  s_cc78a9ce6fe6e4::t_5739b6f2ec8ecb 70-71
+  s_cc78a9ce6fe6e4::t_d645cdea16af24 60,80
+src/models/bin/cfg/model/a3/thin_obstacle.xml
+  s_cc78a9ce6fe6e4::t_10d0484488af52 3,12
+  s_cc78a9ce6fe6e4::t_c5084c763baf01 1-2,10,13-14,16-17
+  s_cc78a9ce6fe6e4::t_139217e3a5a627 7-9
+  s_cc78a9ce6fe6e4::t_14678243304f2c 4-6
+  s_cc78a9ce6fe6e4::t_c075d32d4df8b4 11
+  s_cc78a9ce6fe6e4::t_88ad8c7e8f257b 15
+tests/sdk_scenario.py
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 2,35-38,40-44,46,50
+  s_cc78a9ce6fe6e4::t_82e295e3054865 3-20,23-32,47-48,52,55,105-107,120,123-129
+  s_cc78a9ce6fe6e4::t_9d115e3863f5cb 1,21-22,33-34,39,45,49,51,53-54,56-104,108-119,121-122
+src/module/mujoco_sim_module/transmission/pair_drive_test.cc
+  s_cc78a9ce6fe6e4::t_104903d359161b 1-2,4,6,8-10,12-17,19
+  s_cc78a9ce6fe6e4::t_ca9c057f894437 7
+src/models/bin/cfg/model/a3/flat.xml
+  s_cc78a9ce6fe6e4::t_c5084c763baf01 1-2,10,12
+  s_cc78a9ce6fe6e4::t_10d0484488af52 3
+  s_cc78a9ce6fe6e4::t_14678243304f2c 4-6
+  s_cc78a9ce6fe6e4::t_8225782b6b8ddd 8,11
+src/models/bin/start_t3d0.sh
+  s_cc78a9ce6fe6e4::t_f757d3efc7a8c0 33,60-62
+  s_cc78a9ce6fe6e4::t_34722e44074a05 13-15,43,46,65
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 2,35
+  s_cc78a9ce6fe6e4::t_6cea7b511a9771 6-11,16
+  s_cc78a9ce6fe6e4::t_d3aba79c32a9f0 26-27,31,34,37-42,45,47-51,59,66-73
+  s_cc78a9ce6fe6e4::t_a39b573f820400 1,3-5,12,17-25,28-30,32,36,44,52-58,63-64
+src/module/mujoco_sim_module/transmission/ankle_solver.cc
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 2-450
+  s_cc78a9ce6fe6e4::t_3972dfb2c770e2 1,451
+src/module/mujoco_sim_module/publisher/imu_sensor_publisher.cc
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 65
+  s_cc78a9ce6fe6e4::t_bbb553b46d7df8 15,28,152
+tools/replay.py
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 1,3-4,6-7,9-19,26-36
+  s_cc78a9ce6fe6e4::t_b215bfdfa6eed5 20-25
+tools/update_hal_profiles.py
+  s_cc78a9ce6fe6e4::t_15b0a2debaa06f 74-78,80-93,95-104,106-108
+  s_cc78a9ce6fe6e4::t_ca9c057f894437 23-25,114-119
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 2-8,28-56,58-64
+  s_cc78a9ce6fe6e4::t_139217e3a5a627 11-22,109
+  s_cc78a9ce6fe6e4::t_17d7c8bb7db4f1 1,9-10,26-27,57,65-73,79,94,105,110-113
+src/models/bin/cfg/a3_t3d0.yaml
+  s_cc78a9ce6fe6e4::t_5739b6f2ec8ecb 139-141,158-163
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 4-12,16,19-28,31-63,67,69,71,73,75,78,80,82,86,89-90,92,98,102,105,120,134-137,143-146,148-151,153-156,165-167,169-175,178-184,186-192,194-200,203-206,208-211,213-216,218-221,223-251,253-256,260-261
+  s_cc78a9ce6fe6e4::t_15b0a2debaa06f 262,269-298
+  s_cc78a9ce6fe6e4::t_9369cfbcf3ddd3 65-66
+  s_cc78a9ce6fe6e4::t_139217e3a5a627 68,70,72,74,76,79,81,83,87,99,103-104,106-119,121-124,127-130,263
+  s_cc78a9ce6fe6e4::t_34722e44074a05 95,300
+  s_cc78a9ce6fe6e4::t_f80cfcd2c226b0 100-101,125-126,131-132,138,142,147,152,157,164,176-177,185,193,201-202,207,212,217,222,252,257-259,264-268,299
+src/models/CMakeLists.txt
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 16-22
+.github/workflows/build-workflow.yml
+  s_cc78a9ce6fe6e4::t_34745c756bbcab 51-63,65-76
+  s_cc78a9ce6fe6e4::t_ac79132611f37e 64
+  s_cc78a9ce6fe6e4::t_0ec02cfe85f3c9 43,50,77-79
+src/module/mujoco_sim_module/publisher/pose_twist_ros2_publisher.cc
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 106,161,215
+examples/locomotion/run.py
+  s_cc78a9ce6fe6e4::t_b215bfdfa6eed5 19-25,27
+  s_cc78a9ce6fe6e4::t_b014d82cd36c04 15-18,26,28-70,80-84,95,119
+  s_cc78a9ce6fe6e4::t_eb19dfd1472cda 1,3-14,72-76,85,96-97,106-109,114,116,118,122-123,145-149,154
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 2,71,77-79,98-105,110-113,115,117,120-121,124-144,150-153,155-165
+  s_cc78a9ce6fe6e4::t_bffc77ca81cf9d 86-94
+docs/licenses/MIT-collision-assets.txt
+  s_cc78a9ce6fe6e4::t_ca9c057f894437 1-21
+AGENTS.md
+  s_cc78a9ce6fe6e4::t_84a2d57045df59 8,22,26
+  s_cc78a9ce6fe6e4::t_6cea7b511a9771 19
+  s_cc78a9ce6fe6e4::t_5d3cac2af738b4 1-4,6-7,10-16,18,20-21,23-25,27-29,31-33
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 5,34
+  s_cc78a9ce6fe6e4::t_720d4a49f1711f 17
+  s_cc78a9ce6fe6e4::t_34745c756bbcab 30
+  s_cc78a9ce6fe6e4::t_96e82651a6e00f 9
+src/module/mujoco_sim_module/publisher/joint_sensor_publisher.cc
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 65,191,193-194,205,209,227-239,245
+  s_cc78a9ce6fe6e4::t_15b0a2debaa06f 168-188
+  s_cc78a9ce6fe6e4::t_ec10408d479042 190,251
+test.sh
+  s_cc78a9ce6fe6e4::t_276040e4450c87 10,12
+src/module/mujoco_sim_module/transmission/pair_drive.h
+  s_cc78a9ce6fe6e4::t_5739b6f2ec8ecb 4-7,14,25,33,40,46-47,52,54-55
+  s_cc78a9ce6fe6e4::t_2b035bfa15226f 1,3,8-13,16-24,26-32,34-39,41-45,48-51,53
+src/models/bin/cfg/model/a3_ultra/urdf/model.urdf
+  s_cc78a9ce6fe6e4::t_be1f0c6d927015 1-2439
+README.md
+  s_cc78a9ce6fe6e4::t_34745c756bbcab 43,67
+  s_cc78a9ce6fe6e4::t_a21460245b2bd2 1,5-8,12,68
+  s_cc78a9ce6fe6e4::t_84a2d57045df59 3,10,14,16,20,22,25,27,29,31,33,39,46,48,50,53-54,59,63,71,73-75,77,79,81-88,90,92
+  s_cc78a9ce6fe6e4::t_f281fa3e41d666 19,66
+  s_cc78a9ce6fe6e4::t_6cea7b511a9771 36
+  s_cc78a9ce6fe6e4::t_34722e44074a05 52,55-56,65
+  s_cc78a9ce6fe6e4::t_d61e522c30711b 42,61
+src/module/mujoco_sim_module/mujoco_sim_module.cc
+  s_cc78a9ce6fe6e4::t_15b0a2debaa06f 190-198,299
+  s_cc78a9ce6fe6e4::t_89ce690158e769 380-383
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 132
+  s_cc78a9ce6fe6e4::t_a21460245b2bd2 141-143
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 33,67-69,130-131,133,147,224-225,423,430,436-449,455,461-462,523-529,542
+  s_cc78a9ce6fe6e4::t_95d65929d2dfea 20,144-146,251,463-472,477,481-484,492-522
+src/models/bin/cfg/model/a3/urdf/model.urdf
+  s_cc78a9ce6fe6e4::t_be1f0c6d927015 1-1139
+.github/workflows/models.yml
+  s_cc78a9ce6fe6e4::t_276040e4450c87 1-15,17-18
+  s_cc78a9ce6fe6e4::t_ae940b475dfa56 16
+src/models/bin/cfg/model/studio/environment.xml
+  s_cc78a9ce6fe6e4::t_10d0484488af52 1,3,5-6,9,13-14,18,20-21,27-28
+  s_cc78a9ce6fe6e4::t_a3c33d637a9b4c 2,4,7-8,10-12,15-17,19,22-26
+tests/sdk_loop.sh
+  s_cc78a9ce6fe6e4::t_276040e4450c87 1-3,16-17,23-28,30-31
+  s_cc78a9ce6fe6e4::t_6cea7b511a9771 15,18-22,29
+  s_cc78a9ce6fe6e4::t_3921afbc04826f 4-14,32-33
+tests/hal_solver_vectors.txt
+  s_cc78a9ce6fe6e4::t_f6ed6855f8849b 1-27
+src/models/bin/studio_viewer.py
+  s_cc78a9ce6fe6e4::t_f1f1708a866340 37-39,74
+  s_cc78a9ce6fe6e4::t_2b7e5455292195 137
+  s_cc78a9ce6fe6e4::t_633644e48dd256 49
+  s_cc78a9ce6fe6e4::t_d3aba79c32a9f0 1-12,14-16,106-108,110-114,122-128,133,139-160,165,170-175,183-186,189,193,196,199-207,211-213,216,218-239,241-249
+  s_cc78a9ce6fe6e4::t_c13e9ee32af284 210
+  s_cc78a9ce6fe6e4::t_f281fa3e41d666 109,136,138,240
+  s_cc78a9ce6fe6e4::t_567231d4f1c987 18-36,40-48,50-73,75-81
+  s_cc78a9ce6fe6e4::t_27a24254aefe10 188
+  s_cc78a9ce6fe6e4::t_e6fcad6c889180 13,17,82-105,208
+  s_cc78a9ce6fe6e4::t_a495dc434f020d 115-121,129-132,134-135,161-164,166-169,176-182,187,190-192,194-195,197-198,209,214-215,217
+docs/TOPICS.md
+  s_cc78a9ce6fe6e4::t_599c2b62d32e29 11,49-52,66
+  s_cc78a9ce6fe6e4::t_ac79132611f37e 5-6
+  s_cc78a9ce6fe6e4::t_ca9c057f894437 9
+  s_cc78a9ce6fe6e4::t_d97f7e887202d1 1-4,13-31,33,36-41,53-55,84-130
+  s_cc78a9ce6fe6e4::t_11fe845b972cec 56-65,67-83
+  s_cc78a9ce6fe6e4::t_c0b4a78bee2ecf 32,34-35,42-48
+  s_cc78a9ce6fe6e4::t_ba3b5b8ea8cce2 7-8,10,12
+src/module/mujoco_sim_module/publisher/joint_sensor_publisher.h
+  s_cc78a9ce6fe6e4::t_15b0a2debaa06f 18,20,122-130
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 134-137
+  s_cc78a9ce6fe6e4::t_9fcb388d56ec1f 15,131-132
+src/models/bin/cfg/a3_ultra_t3d0.yaml
+  s_cc78a9ce6fe6e4::t_15b0a2debaa06f 272,279-308
+  s_cc78a9ce6fe6e4::t_139217e3a5a627 68,70,72,74,76,79,81,83,87,99,103-104,106-119,121-124,127-130,273
+  s_cc78a9ce6fe6e4::t_9369cfbcf3ddd3 65-66
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 4-12,14,16,19-28,31-63,67,69,71,73,75,77-78,80,82,86,89-90,92-93,96-98,102,105,120,134-137,143-146,148-151,153-156,165-167,169-172,174-175,178-184,186-189,191-192,194-200,203-206,208-211,213-216,218-221,223-251,253-256,258-261,263-266,270-271
+  s_cc78a9ce6fe6e4::t_34722e44074a05 95,310
+  s_cc78a9ce6fe6e4::t_5739b6f2ec8ecb 139-141,158-163
+  s_cc78a9ce6fe6e4::t_1c46996b669c1e 100-101,125-126,131-132,138,142,147,152,157,164,173,176-177,185,190,193,201-202,207,212,217,222,252,257,262,267-269,274-278,309
+docs/ASSETS.md
+  s_cc78a9ce6fe6e4::t_fe881333a7e227 5,7,9-15
+  s_cc78a9ce6fe6e4::t_4fabf42e0d95ad 23
+  s_cc78a9ce6fe6e4::t_84a2d57045df59 1,3,17,32,34,36,38,40,42-46,48,50,52
+  s_cc78a9ce6fe6e4::t_4e14fe20430ba8 19
+  s_cc78a9ce6fe6e4::t_b215bfdfa6eed5 25,27-30
+  s_cc78a9ce6fe6e4::t_08a795d1fc431f 21
+src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.cc
+  s_cc78a9ce6fe6e4::t_15b0a2debaa06f 103,234,256-260,262-263,277,289-293,295,324-328,332,336-352
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 9,322-323
+  s_cc78a9ce6fe6e4::t_5739b6f2ec8ecb 225,227,231-232,312-314,317,319-321,331
+  s_cc78a9ce6fe6e4::t_3e61f8bc98c9a4 34-37,79,98-102,224,228-230,315-316,318,329-330,333,353
+src/models/bin/cfg/model/a3_ultra/thin_obstacle.xml
+  s_cc78a9ce6fe6e4::t_c5084c763baf01 1-2,10,13-14,16-17
+  s_cc78a9ce6fe6e4::t_139217e3a5a627 7-9
+  s_cc78a9ce6fe6e4::t_10d0484488af52 3,12
+  s_cc78a9ce6fe6e4::t_14678243304f2c 4-6
+  s_cc78a9ce6fe6e4::t_3307674aedb79a 11
+  s_cc78a9ce6fe6e4::t_1b9f5417fe84eb 15
+src/module/mujoco_sim_module/transmission/waist_solver.cc
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 285-395
+  s_cc78a9ce6fe6e4::t_d2aed5349ebaae 1-284,396-400
+src/module/mujoco_sim_module/publisher/utils.h
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 6
+  s_cc78a9ce6fe6e4::t_656cd0f55078da 14-15
+src/models/bin/cfg/model/a3/robot.xml
+  s_cc78a9ce6fe6e4::t_ca9c057f894437 45-64
+  s_cc78a9ce6fe6e4::t_be1f0c6d927015 76,80,252,256,324,328
+  s_cc78a9ce6fe6e4::t_c5084c763baf01 1-3,5-44,67-68,70-71,73-75,77-79,82-88,90-91,93-95,97-102,104,106,108-110,112-114,116-118,120-122,124-126,128-130,132-139,141,143-144,146,148,150,152,154,156-158,160-162,164-166,168-170,172-174,176-178,180-187,189,191,193,195-201,210-212,227-229,231-232,234-236,238-240,242-244,247-251,253-255,257-275,277-280,287-288,298,300,302,304,306-308,310-312,314-316,319-323,325-327,329-347,349-352,359-360,370,372,374,376,380,383-402,405-408,415,422,424-425,427-428,430-431,433-434,436-437,439-440,442-443,445-446,448-449,451-452,454-455,457-458,460-461,463-464,466-467,469-470,472-473,475-476,478-479,481,488,490-491,493-494,496-497,499,506-511,516-517,528
+  s_cc78a9ce6fe6e4::t_10d0484488af52 89,230,276,348
+  s_cc78a9ce6fe6e4::t_4e14fe20430ba8 92,96
+  s_cc78a9ce6fe6e4::t_c0272523af6406 207,218,286,294,358,366
+  s_cc78a9ce6fe6e4::t_709a292f58d985 72,81,107,111,115,119,123,127,131,155,159,163,167,171,175,179,202-206,208-209,213-217,219-220,233,237,241,245-246,281-285,289-293,305,309,313,317-318,353-357,361-365,381-382,403-404,409-410,416-421,482-487,500-505,512-515,519-526
+tools/generate_models.py
+  s_cc78a9ce6fe6e4::t_c5084c763baf01 3,8-9,11-27,67-68,71-74,83-99,101-103,106-110,118-121,125,127-130,137,142-145,154-159,171-172,180-188,198-203,205-207,213-215,217-220,231,233-234,253-262,273,283,303,313-314
+  s_cc78a9ce6fe6e4::t_139217e3a5a627 271-272
+  s_cc78a9ce6fe6e4::t_4e14fe20430ba8 51,53-57
+  s_cc78a9ce6fe6e4::t_be1f0c6d927015 75-76,80-81
+  s_cc78a9ce6fe6e4::t_8b547b5baf3c0c 4,160,167-170
+  s_cc78a9ce6fe6e4::t_10d0484488af52 221,242,263,280,291
+  s_cc78a9ce6fe6e4::t_14678243304f2c 264-268,270
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 2,63,77-79,111-117,122-124,126,131-136,138-141,146-152,161-165,173-179,189-196,208-212,222-227,229-230,232,235-241,243-244,274-279,282,284-290,292-296,298-299
+  s_cc78a9ce6fe6e4::t_ca9c057f894437 1,66,69-70,82,100,104-105,204,216,248,251,304-309,311-312,315
+  s_cc78a9ce6fe6e4::t_b35e16ae9d99cd 5-7,28-50,52,58-62,245-247,249-250,252,269,281,297,310
+src/models/bin/start_t3d0_ultra.sh
+  s_cc78a9ce6fe6e4::t_6cea7b511a9771 1-2
+tools/install_sim.sh
+  s_cc78a9ce6fe6e4::t_34722e44074a05 2,5,8-12,15-19
+  s_cc78a9ce6fe6e4::t_d3aba79c32a9f0 1,3-4,6-7,13-14,20
+build.sh
+  s_cc78a9ce6fe6e4::t_276040e4450c87 15,17
+src/models/bin/cfg/model/a3_ultra/flat.xml
+  s_cc78a9ce6fe6e4::t_14678243304f2c 4-6
+  s_cc78a9ce6fe6e4::t_c5084c763baf01 1-2,7,9-10,12-13
+  s_cc78a9ce6fe6e4::t_10d0484488af52 3
+  s_cc78a9ce6fe6e4::t_9bc079d8db9015 8,11
+tests/contact_benchmark.py
+  s_cc78a9ce6fe6e4::t_e37128fc0b7443 1,4,7-15,17-23,26-28,30-33,35-36,38-39,44-46,50,54,56-57,59-61,66,79,87
+  s_cc78a9ce6fe6e4::t_139217e3a5a627 16,43
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 24-25,29,34,37,41,48-49,53,55,64,67-75
+  s_cc78a9ce6fe6e4::t_7059a305ea9980 51-52,62-63,65
+  s_cc78a9ce6fe6e4::t_e4c2ebd0a04ad4 58
+  s_cc78a9ce6fe6e4::t_9338f304c45a7b 40,42,47,80-86
+tests/solver_regression.py
+  s_cc78a9ce6fe6e4::t_276040e4450c87 1,3-11,27,29
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 2,12-26,28,30-32
+src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.h
+  s_cc78a9ce6fe6e4::t_5739b6f2ec8ecb 7
+  s_cc78a9ce6fe6e4::t_15b0a2debaa06f 112,114,138-140
+  s_cc78a9ce6fe6e4::t_18b2fee5858007 109-111,113,115-118
+  s_cc78a9ce6fe6e4::t_4e7a57d704e880 6,29-30,62,134,141-142
+.github/workflows/cppcheck.yml
+  s_cc78a9ce6fe6e4::t_e89ad3e15525ea 1,13,29-30,32-33,35-59,62
+.github/workflows/test-workflow.yml
+  s_cc78a9ce6fe6e4::t_1d0c894eeb3e39 41,47
+.gitignore
+  s_cc78a9ce6fe6e4::t_fcfaeef75fca7d 20-21
+CMakeLists.txt
+  s_cc78a9ce6fe6e4::t_e37092902ca901 15-17,46
+cmake/GetMujoco.cmake
+  s_cc78a9ce6fe6e4::t_1bf565d9336b39 9
+format.sh
+  s_cc78a9ce6fe6e4::t_f4ff9f4ece08ac 1-12
+requirements-sim.txt
+  s_cc78a9ce6fe6e4::t_208b50c0da8152 1-3
+src/CMakeLists.txt
+  s_cc78a9ce6fe6e4::t_3300300ea37279 12
+src/models/bin/cfg/model/a3_ultra/robot.xml
+  s_cc78a9ce6fe6e4::t_3c9f9a93a353c4 1-795
+src/module/mujoco_sim_module/publisher/imu_sensor_publisher.h
+  s_cc78a9ce6fe6e4::t_72e728a637e367 24
+src/module/mujoco_sim_module/studio_stream.cc
+  s_cc78a9ce6fe6e4::t_497dc4f87d272a 1,3-7,9-16,18,20-29,32-35,37-48,50-68
+src/module/mujoco_sim_module/studio_stream.h
+  s_cc78a9ce6fe6e4::t_793277b482dff4 1,4-6,8-9,11,13,15-25,28-32,34
+src/module/mujoco_sim_module/studio_stream_test.cc
+  s_cc78a9ce6fe6e4::t_5fd1cd7161498c 1,3-5,7-69
+src/module/mujoco_sim_module/subscriber/sim_reset_ros2_subscriber.cc
+  s_cc78a9ce6fe6e4::t_84c9e25d88f9e8 12-58,82,115,117-125,129,142
+src/module/mujoco_sim_module/subscriber/sim_reset_ros2_subscriber.h
+  s_cc78a9ce6fe6e4::t_6fe3e47c8bd690 6,32,43-44
+src/module/mujoco_sim_module/subscriber/subscriber_base.h
+  s_cc78a9ce6fe6e4::t_9f59a5aa3e4753 31-33
+src/module/mujoco_sim_module/transmission/a3_ankle_waist_solver/ankle_solver.h
+  s_cc78a9ce6fe6e4::t_a3859e96ba0dbc 1-6,9,11-15,17-22,24,26-46,48-54,56-87,90-91,93
+src/module/mujoco_sim_module/transmission/a3_ankle_waist_solver/solver_math_utils.hpp
+  s_cc78a9ce6fe6e4::t_eed5747a5de64f 1-103
+src/module/mujoco_sim_module/transmission/a3_ankle_waist_solver/waist_solver.h
+  s_cc78a9ce6fe6e4::t_3cf33b7322b23f 1-6,9,11-15,17-22,24,26-31,33-38,40-46,48-54,56-62,64-70,72-79,81-87,89-91,93
+src/module/mujoco_sim_module/transmission/parallel_pair.h
+  s_cc78a9ce6fe6e4::t_e019926e61a1db 3-10,12-18,20-39
+src/protocols/joint_msgs/CMakeLists.txt
+  s_cc78a9ce6fe6e4::t_66e91e6db2fe1d 26
+src/protocols/mujoco_sim_msgs/CMakeLists.txt
+  s_cc78a9ce6fe6e4::t_24362cfb0b2368 17,21
+tests/solver_vectors.cc
+  s_cc78a9ce6fe6e4::t_efc2ead41341cb 1-3,5-16,18,21-27
+tools/pd_stand_angles.json
+  s_cc78a9ce6fe6e4::t_2016a29cbe7ce4 1-31
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "0.16.0",
+  "base_commit_sha": "c7cb0af895d91b00a005c17f416ec8ba09d3cfb9",
+  "prompts": {},
+  "sessions": {
+    "s_cc78a9ce6fe6e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a201c5-21dc-7b40-9628-46d28d2cdd22",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhangyi <zhangyi_1357@sjtu.edu.cn>",
+      "custom_attributes": {
+        "tlab.session_started_at": "2026-11-22T05:40:49Z",
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.token_usage.input_tokens": "1244774",
+        "tlab.token_usage.output_tokens": "260321",
+        "tlab.token_usage.cache_read_tokens": "113058560"
+      }
+    }
+  },
+  "changes": [
+    {
+      "new_path": ".github/workflows/models.yml",
+      "additions": {
+        "human": 1,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 17
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "AGENTS.md",
+      "additions": {
+        "human": 1,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 33
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "docs/ASSETS.md",
+      "additions": {
+        "human": 11,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 41
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "docs/TOPICS.md",
+      "additions": {
+        "human": 4,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 126
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "docs/licenses/MIT-collision-assets.txt",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 21
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "examples/locomotion/run.py",
+      "additions": {
+        "human": 29,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 136
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "requirements-sim.txt",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/a3_t3d0.yaml",
+      "additions": {
+        "human": 35,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 265
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/a3_ultra_t3d0.yaml",
+      "additions": {
+        "human": 39,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 271
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/a3/flat.xml",
+      "additions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 11
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/a3/robot.xml",
+      "additions": {
+        "human": 116,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 416
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/a3/thin_obstacle.xml",
+      "additions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 15
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/a3/urdf/model.urdf",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1139
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/a3_ultra/flat.xml",
+      "additions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 11
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/a3_ultra/robot.xml",
+      "additions": {
+        "human": 114,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 681
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/a3_ultra/thin_obstacle.xml",
+      "additions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 15
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/a3_ultra/urdf/model.urdf",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2439
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/cfg/model/studio/environment.xml",
+      "additions": {
+        "human": 16,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 12
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/start_t3d0.sh",
+      "additions": {
+        "human": 39,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 34
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/start_t3d0_ultra.sh",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/models/bin/studio_viewer.py",
+      "additions": {
+        "human": 58,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 191
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/studio_stream.cc",
+      "additions": {
+        "human": 13,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 55
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/studio_stream.h",
+      "additions": {
+        "human": 14,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 20
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/studio_stream_test.cc",
+      "additions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 67
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/transmission/a3_ankle_waist_solver/ankle_solver.h",
+      "additions": {
+        "human": 11,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 82
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/transmission/a3_ankle_waist_solver/solver_math_utils.hpp",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 103
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/transmission/a3_ankle_waist_solver/waist_solver.h",
+      "additions": {
+        "human": 15,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 78
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/transmission/ankle_solver.cc",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 451
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/transmission/pair_drive.h",
+      "additions": {
+        "human": 43,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 12
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/transmission/pair_drive_test.cc",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 19
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/transmission/parallel_pair.h",
+      "additions": {
+        "human": 29,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 10
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "src/module/mujoco_sim_module/transmission/waist_solver.cc",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 400
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tests/contact_benchmark.py",
+      "additions": {
+        "human": 14,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 73
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tests/hal_solver_vectors.txt",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 27
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tests/models.py",
+      "additions": {
+        "human": 99,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 143
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tests/sdk_loop.sh",
+      "additions": {
+        "human": 14,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 19
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tests/sdk_scenario.py",
+      "additions": {
+        "human": 105,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 24
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tests/solver_regression.py",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 32
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tests/solver_vectors.cc",
+      "additions": {
+        "human": 4,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 23
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tools/closed_chain.py",
+      "additions": {
+        "human": 134,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tools/generate_models.py",
+      "additions": {
+        "human": 69,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 246
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tools/install_sim.sh",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 20
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tools/pd_stand_angles.json",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 31
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tools/replay.py",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 36
+          }
+        ]
+      }
+    },
+    {
+      "new_path": "tools/update_hal_profiles.py",
+      "additions": {
+        "human": 43,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 76
+          }
+        ]
+      }
+    },
+    {
+      "old_path": ".github/workflows/build-workflow.yml",
+      "new_path": ".github/workflows/build-workflow.yml",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 31
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1
+      }
+    },
+    {
+      "old_path": ".github/workflows/cppcheck.yml",
+      "new_path": ".github/workflows/cppcheck.yml",
+      "additions": {
+        "human": 31,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 177
+      }
+    },
+    {
+      "old_path": ".github/workflows/test-workflow.yml",
+      "new_path": ".github/workflows/test-workflow.yml",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      },
+      "deletions": {
+        "human": 2
+      }
+    },
+    {
+      "old_path": ".gitignore",
+      "new_path": ".gitignore",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      }
+    },
+    {
+      "old_path": ".pycodestyle",
+      "deletions": {
+        "human": 6
+      }
+    },
+    {
+      "old_path": "CMakeLists.txt",
+      "new_path": "CMakeLists.txt",
+      "additions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      },
+      "deletions": {
+        "human": 4,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "README.md",
+      "new_path": "README.md",
+      "additions": {
+        "human": 9,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 44
+          }
+        ]
+      },
+      "deletions": {
+        "human": 31,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 253
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "build.sh",
+      "new_path": "build.sh",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "cmake/GetAimRT.cmake",
+      "new_path": "cmake/GetAimRT.cmake",
+      "deletions": {
+        "human": 2
+      }
+    },
+    {
+      "old_path": "cmake/GetMujoco.cmake",
+      "new_path": "cmake/GetMujoco.cmake",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1
+      }
+    },
+    {
+      "old_path": "format.sh",
+      "new_path": "format.sh",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 12
+          }
+        ]
+      },
+      "deletions": {
+        "human": 23
+      }
+    },
+    {
+      "old_path": "src/CMakeLists.txt",
+      "new_path": "src/CMakeLists.txt",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/CMakeLists.txt",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 7
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/CMakeLists.txt",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 28
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/hardware_type_supprot_pkg/CMakeLists.txt",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 53
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/hardware_type_supprot_pkg/type_support_pkg_main.cc",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 43
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/examples_hardware_imu_pb_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 60
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/examples_hardware_imu_ros2_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 60
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/examples_hardware_joint_pb_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 78
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/examples_hardware_joint_ros2_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 81
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/examples_hardware_touch_sensor_pb_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 77
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/examples_hardware_touch_sensor_ros2_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 77
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/model/examples_hardware_imu_model.xml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 46
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/model/examples_hardware_joint_model.xml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 39
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/cfg/model/examples_hardware_touch_model.xml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 61
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/start_examples_hardware_imu_pb.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/start_examples_hardware_imu_ros2.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/start_examples_hardware_joint_pb.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/start_examples_hardware_joint_ros2.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 7
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/start_examples_hardware_touch_sensor_pb.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/start_examples_hardware_touch_sensor_ros2.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 7
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/tools/pb_joint_command_tool.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 40
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/hardware/install/linux/bin/tools/ros2_joint_command_tool.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 47
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/CMakeLists.txt",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 32
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/cfg/examples_inverted_pendulum_time_manipulator_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 95
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/cfg/examples_inverted_pendulum_with_pid_control_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 85
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/cfg/model/flat.xml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 24
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/cfg/model/inverted_pendulum.xml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 45
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/cfg/model/inverted_pendulum_flat.xml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 6
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/start_examples_inverted_pendulum_time_manipulator.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/start_examples_inverted_pendulum_with_pid_control.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/tools/inverted_pendulum_pid_gui.py",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 258
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/install/linux/bin/tools/inverted_pendulum_time_manipulator.py",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 100
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/module/pid_control_module/CMakeLists.txt",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 46
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/module/pid_control_module/global.cc",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 12
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/module/pid_control_module/global.h",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 13
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/module/pid_control_module/pid_control_algorithm.h",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 49
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/module/pid_control_module/pid_control_module.cc",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 86
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/module/pid_control_module/pid_control_module.h",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 44
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/module/pid_control_module/pid_control_service.cc",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 36
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/module/pid_control_module/pid_control_service.h",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 32
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/pkg/inverted_pendulum_pkg/CMakeLists.txt",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 32
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/examples/inverted_pendulum/pkg/inverted_pendulum_pkg/pkg_main.cc",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 14
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/models/CMakeLists.txt",
+      "new_path": "src/models/CMakeLists.txt",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 7
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/models/bin/cfg/a3_pingpong_iceoryx_cfg.yaml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 244
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/models/bin/cfg/model/a3_pingpong/a3_pingpong.xml",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 490
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/models/bin/start_a3_pingpong_iceoryx.sh",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 50
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/CMakeLists.txt",
+      "new_path": "src/module/mujoco_sim_module/CMakeLists.txt",
+      "additions": {
+        "human": 1,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      },
+      "deletions": {
+        "human": 5,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/mujoco_sim_module.cc",
+      "new_path": "src/module/mujoco_sim_module/mujoco_sim_module.cc",
+      "additions": {
+        "human": 64,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 42
+          }
+        ]
+      },
+      "deletions": {
+        "human": 5,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 19
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/mujoco_sim_module.h",
+      "new_path": "src/module/mujoco_sim_module/mujoco_sim_module.h",
+      "additions": {
+        "human": 3,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/publisher/imu_sensor_publisher.cc",
+      "new_path": "src/module/mujoco_sim_module/publisher/imu_sensor_publisher.cc",
+      "additions": {
+        "human": 3,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/publisher/imu_sensor_publisher.h",
+      "new_path": "src/module/mujoco_sim_module/publisher/imu_sensor_publisher.h",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/publisher/joint_sensor_publisher.cc",
+      "new_path": "src/module/mujoco_sim_module/publisher/joint_sensor_publisher.cc",
+      "additions": {
+        "human": 15,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 28
+          }
+        ]
+      },
+      "deletions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/publisher/joint_sensor_publisher.h",
+      "new_path": "src/module/mujoco_sim_module/publisher/joint_sensor_publisher.h",
+      "additions": {
+        "human": 7,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 11
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/publisher/pose_twist_ros2_publisher.cc",
+      "new_path": "src/module/mujoco_sim_module/publisher/pose_twist_ros2_publisher.cc",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/publisher/touch_sensor_publisher.cc",
+      "new_path": "src/module/mujoco_sim_module/publisher/touch_sensor_publisher.cc",
+      "additions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 2,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/publisher/utils.h",
+      "new_path": "src/module/mujoco_sim_module/publisher/utils.h",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.cc",
+      "new_path": "src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.cc",
+      "additions": {
+        "human": 34,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 41
+          }
+        ]
+      },
+      "deletions": {
+        "human": 9,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.h",
+      "new_path": "src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.h",
+      "additions": {
+        "human": 7,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 14
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/subscriber/sim_reset_ros2_subscriber.cc",
+      "new_path": "src/module/mujoco_sim_module/subscriber/sim_reset_ros2_subscriber.cc",
+      "additions": {
+        "human": 59,
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/subscriber/sim_reset_ros2_subscriber.h",
+      "new_path": "src/module/mujoco_sim_module/subscriber/sim_reset_ros2_subscriber.h",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 4
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1
+      }
+    },
+    {
+      "old_path": "src/module/mujoco_sim_module/subscriber/subscriber_base.h",
+      "new_path": "src/module/mujoco_sim_module/subscriber/subscriber_base.h",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 3
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/protocols/CMakeLists.txt",
+      "new_path": "src/protocols/CMakeLists.txt",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 4
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/protocols/examples/inverted_pendulum/CMakeLists.txt",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 27
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/protocols/examples/inverted_pendulum/pid_control.proto",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 36
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/protocols/joint_msgs/CMakeLists.txt",
+      "new_path": "src/protocols/joint_msgs/CMakeLists.txt",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 5
+      }
+    },
+    {
+      "old_path": "src/protocols/mujoco_sim_msgs/CMakeLists.txt",
+      "new_path": "src/protocols/mujoco_sim_msgs/CMakeLists.txt",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      },
+      "deletions": {
+        "human": 12
+      }
+    },
+    {
+      "old_path": "test.sh",
+      "new_path": "test.sh",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 2
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_cc78a9ce6fe6e4",
+            "lines": 5
+          }
+        ]
+      }
+    }
+  ]
+}
