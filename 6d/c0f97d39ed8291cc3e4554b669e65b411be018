@@ -1,0 +1,114 @@
+tools/generate_models.py
+  s_a185d7f47ab3ca::t_4e6f23c7c26b00 85-88
+tests/models.py
+  s_a185d7f47ab3ca::t_67f7e81d59040d 113-117
+README.md
+  s_a185d7f47ab3ca::t_078cf0fbea4bcd 14
+docs/ASSETS.md
+  s_a185d7f47ab3ca::t_070789ebab0423 3
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.0.0",
+  "base_commit_sha": "6dc0f97d39ed8291cc3e4554b669e65b411be018",
+  "prompts": {},
+  "sessions": {
+    "s_a185d7f47ab3ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210c6-933c-7173-86fd-6224a1a2a728",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhangyi <zhangyi_1357@sjtu.edu.cn>",
+      "custom_attributes": {
+        "tlab.session_started_at": "2026-11-25T03:41:01Z",
+        "tlab.token_usage.output_tokens": "5821",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":4,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"d4302341eb088d933d6fb026bd6bba5fe941e7090c09f7e0289b1f763399a15a\",\"start_ms\":1795577805075,\"end_ms\":1795577842349,\"method\":\"native_interval\"},{\"source_key\":\"2c1d934849998d0faa51a7d988da553b6c191f6c7b93da6afc3803264f3df433\",\"start_ms\":1795577873824,\"end_ms\":1795577957523,\"method\":\"native_interval\"},{\"source_key\":\"73d22115b38a258a6bb938c88d80034b8c98563f00f6a6c1941190395d7d3ce9\",\"start_ms\":1795578030507,\"end_ms\":1795578258500,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"c72db9a742f1b68c8f05609cb8e769cd37b5322dd226c2fce5d2a323b451613c\",\"reason\":\"missing_boundary\",\"start_ms\":1795578258753}]}",
+        "tlab.token_usage.cache_read_tokens": "1957376",
+        "tlab.token_usage.input_tokens": "44757",
+        "tlab.token_usage.cache_creation_tokens": "0"
+      }
+    }
+  },
+  "changes": [
+    {
+      "old_path": "README.md",
+      "new_path": "README.md",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_a185d7f47ab3ca",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1
+      }
+    },
+    {
+      "old_path": "docs/ASSETS.md",
+      "new_path": "docs/ASSETS.md",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_a185d7f47ab3ca",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 1
+      }
+    },
+    {
+      "old_path": "src/models/bin/cfg/model/a3_ultra/robot.xml",
+      "new_path": "src/models/bin/cfg/model/a3_ultra/robot.xml",
+      "deletions": {
+        "human": 1,
+        "ai": [
+          {
+            "session_id": "s_a185d7f47ab3ca",
+            "lines": 9
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "src/models/bin/cfg/model/a3_ultra/urdf/model.urdf",
+      "new_path": "src/models/bin/cfg/model/a3_ultra/urdf/model.urdf",
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_a185d7f47ab3ca",
+            "lines": 54
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "tests/models.py",
+      "new_path": "tests/models.py",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_a185d7f47ab3ca",
+            "lines": 5
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "tools/generate_models.py",
+      "new_path": "tools/generate_models.py",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_a185d7f47ab3ca",
+            "lines": 4
+          }
+        ]
+      }
+    }
+  ]
+}
