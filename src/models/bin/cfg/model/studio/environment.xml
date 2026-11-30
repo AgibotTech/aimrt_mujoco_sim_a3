@@ -1,0 +1,28 @@
+<mujocoinclude>
+  <statistic center="0 0 1" extent="2.5"/>
+  <visual>
+    <global azimuth="-141" elevation="-15" fovy="42" offwidth="1600" offheight="900"/>
+    <quality shadowsize="2048" offsamples="4"/>
+    <headlight ambient=".25 .27 .30" diffuse=".28 .28 .28" specular=".08 .08 .08"/>
+    <map fogstart="2" fogend="9" shadowscale="2"/>
+    <rgba fog=".32 .40 .45 1" haze=".32 .40 .45 1"/>
+  </visual>
+  <custom>
+    <text name="filament.shadows.type" data="pcss"/>
+  </custom>
+  <asset>
+    <texture name="studio_sky" type="skybox" builtin="gradient" width="256" height="1536"
+             rgb1=".20 .29 .37" rgb2=".54 .61 .67"/>
+    <texture name="studio_fill" type="cube" builtin="gradient" width="64" height="64"
+             rgb1=".91 .94 1" rgb2=".63 .59 .53"/>
+    <material name="track" texture="track_surface" texuniform="true" texrepeat=".25 .25"
+              roughness=".8" metallic="0" reflectance=".012"/>
+  </asset>
+  <worldbody>
+    <light name="key" type="directional" pos="2 -3 5" dir="-.38 .49 -.78" intensity="55000"
+           diffuse="1 .94 .85" bulbradius=".12"/>
+    <light name="rim" type="directional" pos="-2 2 3" dir=".6 -.5 -.65" intensity="34000"
+           diffuse=".76 .87 1" castshadow="false"/>
+    <light name="softbox" type="image" texture="studio_fill" intensity="9500"/>
+  </worldbody>
+</mujocoinclude>

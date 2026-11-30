@@ -1,0 +1,18 @@
+name: T3.0 headless simulation
+on: [push, pull_request]
+jobs:
+  models:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-sim.txt
+      - run: python tests/models.py && python tests/solver_regression.py
+      - run: python tests/contact_benchmark.py
+      - run: |
+          for robot in a3 a3_ultra; do
+            python examples/locomotion/run.py "$robot" pd --record "$RUNNER_TEMP/$robot.npz"
+            python tools/replay.py "$RUNNER_TEMP/$robot.npz"
+          done

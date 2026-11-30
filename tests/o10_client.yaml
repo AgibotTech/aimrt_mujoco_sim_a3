@@ -1,0 +1,20 @@
+aimrt:
+  plugin:
+    plugins:
+    - name: iceoryx_plugin
+      path: ./libaimrt_iceoryx_plugin.so
+    - name: ros2_plugin
+      path: ./libaimrt_ros2_plugin.so
+      options: {node_name: o10_interface_check, executor_type: SingleThreaded}
+  channel:
+    backends: [{type: iceoryx}]
+    pub_topics_options: [{topic_name: "(.*)", enable_backends: [iceoryx]}]
+    sub_topics_options: [{topic_name: "(.*)", enable_backends: [iceoryx]}]
+  rpc:
+    backends:
+    - type: ros2
+      options:
+        clients_options:
+        - func_name: "(.*)"
+          qos: {history: keep_last, depth: 10, reliability: best_effort, durability: volatile}
+    clients_options: [{func_name: "(.*)", enable_backends: [ros2]}]

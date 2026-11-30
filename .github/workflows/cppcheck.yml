@@ -1,0 +1,62 @@
+name: Static analysis
+
+on:
+  workflow_call:
+    inputs:
+      platform:
+        required: true
+        type: string
+        default: ubuntu
+
+jobs:
+  check:
+    runs-on: ${{ inputs.platform }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: set up python
+        uses: actions/setup-python@v4
+        with:
+            python-version: '3.10'
+
+      - name: Set up dependencies
+        run: |
+            wget -O- https://apt.llvm.org/llvm-snapshot.gpg.key | sudo apt-key add -
+            sudo add-apt-repository "deb http://apt.llvm.org/jammy/ llvm-toolchain-jammy-15 main"
+            sudo apt-get update
+            sudo apt purge clang-format-14 -y
+            sudo apt-get install cppcheck git clang-format-15 -y
+            python -m pip install cmakelang==0.6.13 ruff==0.12.10
+
+      - name: Analyze C++ sources
+        shell: bash
+        run: |
+          find src tests -type f -name '*.cc' ! -name '*_test.cc' > "$RUNNER_TEMP/sources"
+          cppcheck --std=c++20 --enable=warning,style,performance,portability,missingInclude \
+            --file-list="$RUNNER_TEMP/sources" --xml 2>"$RUNNER_TEMP/cppcheck.xml"
+          python - "$RUNNER_TEMP/cppcheck.xml" <<'PYTHON'
+          import os
+          import sys
+          import xml.etree.ElementTree as ET
+          from collections import Counter
+
+          counts = Counter()
+          for issue in ET.parse(sys.argv[1]).iterfind(".//error"):
+              severity = issue.get("severity")
+              if severity == "error":
+                  if issue.get("id") in {"syntaxError", "internalAstError", "unknownMacro"} or "Syntax" in issue.get("msg", ""):
+                      continue
+                  print(issue.get("msg"))
+              counts[severity] += 1
+          for severity in ("information", "performance", "style", "portability", "warning", "error"):
+              print(f"{severity}: {counts[severity]}")
+              limit = os.environ.get(f"{severity.upper()}_SEVERITY_MAX")
+              if limit is not None and counts[severity] >= int(limit):
+                  sys.exit(1)
+          PYTHON
+
+      - name: Check formatting
+        run: |
+          ./format.sh
+          git diff --exit-code

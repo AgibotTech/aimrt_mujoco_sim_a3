@@ -1,0 +1,327 @@
+aimrt:
+  plugin:
+    plugins:
+    - name: net_plugin
+      path: ./libaimrt_net_plugin.so
+      options:
+        thread_num: 2
+        http_options: {listen_ip: 127.0.0.1, listen_port: 56422}
+    - name: iceoryx_plugin
+      path: ./libaimrt_iceoryx_plugin.so
+      options:
+        shm_init_size: 2048
+    - name: ros2_plugin
+      path: ./libaimrt_ros2_plugin.so
+      options:
+        node_name: a3_ultra_sim
+        executor_type: SingleThreaded
+  log:
+    core_lvl: INFO
+    backends:
+    - type: console
+  executor:
+    executors:
+    - name: gui_thread
+      type: simple_thread
+    - name: sim_thread
+      type: asio_thread
+      options:
+        thread_num: 1
+    - name: work_thread_pool
+      type: asio_thread
+      options:
+        thread_num: 4
+  channel:
+    backends:
+    - type: iceoryx
+    - type: ros2
+      options:
+        pub_topics_options:
+        - topic_name: /sim/a3/pelvis_pose
+          use_serialized: false
+          qos:
+            history: keep_last
+            depth: 10
+            reliability: reliable
+            durability: volatile
+        - topic_name: /sim/a3/pelvis_twist
+          use_serialized: false
+          qos:
+            history: keep_last
+            depth: 10
+            reliability: reliable
+            durability: volatile
+        - topic_name: /tf
+          use_serialized: false
+          qos:
+            history: keep_last
+            depth: 100
+            reliability: reliable
+            durability: volatile
+        sub_topics_options:
+        - topic_name: /sim/a3/reset
+          use_serialized: false
+          qos:
+            history: keep_last
+            depth: 10
+            reliability: reliable
+            durability: volatile
+    pub_topics_options:
+    - topic_name: /hal_debug/(.*)
+      enable_backends: [iceoryx]
+    - topic_name: /ros2/body_drive/(.*)
+      enable_backends: [ros2]
+    - topic_name: /body_drive/(.*)
+      enable_backends: [iceoryx]
+    - topic_name: /sim/a3/(.*)
+      enable_backends: [ros2]
+    - topic_name: /tf
+      enable_backends: [ros2]
+    - topic_name: (.*)
+      enable_backends: [iceoryx]
+    sub_topics_options:
+    - topic_name: /body_drive/(.*)
+      enable_backends: [iceoryx]
+    - topic_name: /sim/a3/reset
+      enable_backends: [ros2]
+    - topic_name: (.*)
+      enable_backends: [iceoryx]
+  rpc:
+    backends:
+    - type: http
+    - type: ros2
+      options:
+        servers_options:
+        - func_name: "(.*)"
+          qos: {history: keep_last, depth: 10, reliability: best_effort, durability: volatile}
+    servers_options:
+    - func_name: "pb:/aimdk.protocol.HalHandService/(.*)"
+      enable_backends: [http, ros2]
+  module:
+    pkgs:
+    - path: ../lib/libmujoco_sim_pkg.so
+      enable_modules: [MujocoSimModule]
+    modules:
+    - name: MujocoSimModule
+      log_lvl: INFO
+MujocoSimModule:
+  o10_hands: true
+  simulation_model_path: ./cfg/model/a3_ultra/flat.xml
+  sim_executor: sim_thread
+  gui_executor: gui_thread
+  default_free_camera_focus_body: pelvis_link
+  default_camera_distance: 3.2
+  joint_groups:
+    waist: &id001
+    - {name: waist_yaw_joint, bind_joint: waist_yaw_joint, direction: 1, offset: 2.617993, mit: [-10.0, 10.0, -30.0, 30.0, -300.0, 300.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: waist_roll_joint, bind_joint: left_waist_motor_joint, direction: 1, offset: 0.0, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: waist_pitch_joint, bind_joint: right_waist_motor_joint, direction: 1, offset: 0.0, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    neck: &id002
+    - {name: head_yaw_joint, bind_joint: head_yaw_joint, direction: 1, offset: -1.04, mit: [-10.0, 10.0, -30.0, 30.0, -50.0, 50.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: ultra_head_pitch_joint, bind_joint: ultra_head_pitch_joint, direction: -1, offset: -0.279, mit: [-10.0, 10.0, -30.0, 30.0, -50.0, 50.0, 0.0, 600.0, 0.0, 30.0]}
+    arm: &id003
+    - {name: left_shoulder_pitch_joint, bind_joint: left_shoulder_pitch_joint, direction: 1, offset: 2.87979, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: left_shoulder_roll_joint, bind_joint: left_shoulder_roll_joint, direction: 1, offset: 2.61799, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: left_shoulder_yaw_joint, bind_joint: left_shoulder_yaw_joint, direction: -1, offset: 2.79253, mit: [-10.0, 10.0, -30.0, 30.0, -70.0, 70.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: left_elbow_joint, bind_joint: left_elbow_joint, direction: -1, offset: 0.95993, mit: [-10.0, 10.0, -30.0, 30.0, -70.0, 70.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: left_wrist_roll_joint, bind_joint: left_wrist_roll_joint, direction: 1, offset: 2.79253, mit: [-10.0, 10.0, -30.0, 30.0, -70.0, 70.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: left_wrist_pitch_joint, bind_joint: left_wrist_pitch_joint, direction: 1, offset: 1.62316, mit: [-10.0, 10.0, -30.0, 30.0, -50.0, 50.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: left_wrist_yaw_joint, bind_joint: left_wrist_yaw_joint, direction: -1, offset: 1.62316, mit: [-10.0, 10.0, -30.0, 30.0, -50.0, 50.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: right_shoulder_pitch_joint, bind_joint: right_shoulder_pitch_joint, direction: -1, offset: -2.87979, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: right_shoulder_roll_joint, bind_joint: right_shoulder_roll_joint, direction: 1, offset: -2.61799, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: right_shoulder_yaw_joint, bind_joint: right_shoulder_yaw_joint, direction: -1, offset: -2.79253, mit: [-10.0, 10.0, -30.0, 30.0, -70.0, 70.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: right_elbow_joint, bind_joint: right_elbow_joint, direction: 1, offset: -0.95993, mit: [-10.0, 10.0, -30.0, 30.0, -70.0, 70.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: right_wrist_roll_joint, bind_joint: right_wrist_roll_joint, direction: 1, offset: -2.79253, mit: [-10.0, 10.0, -30.0, 30.0, -70.0, 70.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: right_wrist_pitch_joint, bind_joint: right_wrist_pitch_joint, direction: -1, offset: -1.62316, mit: [-10.0, 10.0, -30.0, 30.0, -50.0, 50.0, 0.0, 600.0, 0.0, 30.0]}
+    - {name: right_wrist_yaw_joint, bind_joint: right_wrist_yaw_joint, direction: 1, offset: 1.62316, mit: [-10.0, 10.0, -30.0, 30.0, -50.0, 50.0, 0.0, 600.0, 0.0, 30.0]}
+    leg: &id004
+    - {name: left_hip_pitch_joint, bind_joint: left_hip_pitch_joint, direction: 1, offset: -2.9321, mit: [-10.0, 10.0, -30.0, 30.0, -300.0, 300.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: left_hip_roll_joint, bind_joint: left_hip_roll_joint, direction: 1, offset: 1.6057, mit: [-10.0, 10.0, -30.0, 30.0, -300.0, 300.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: left_hip_yaw_joint, bind_joint: left_hip_yaw_joint, direction: -1, offset: -2.7227, mit: [-10.0, 10.0, -30.0, 30.0, -300.0, 300.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: left_knee_joint, bind_joint: left_knee_joint, direction: -1, offset: -2.4958, mit: [-10.0, 10.0, -30.0, 30.0, -400.0, 400.0, 0.0, 2500.0, 0.0, 60.0]}
+    - {name: left_ankle_pitch_joint, bind_joint: left_ankle_motor_up_joint, direction: 1, offset: 0.0, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: left_ankle_roll_joint, bind_joint: left_ankle_motor_down_joint, direction: 1, offset: 0.0, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: right_hip_pitch_joint, bind_joint: right_hip_pitch_joint, direction: -1, offset: 2.9321, mit: [-10.0, 10.0, -30.0, 30.0, -300.0, 300.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: right_hip_roll_joint, bind_joint: right_hip_roll_joint, direction: 1, offset: -1.6057, mit: [-10.0, 10.0, -30.0, 30.0, -300.0, 300.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: right_hip_yaw_joint, bind_joint: right_hip_yaw_joint, direction: -1, offset: 2.7227, mit: [-10.0, 10.0, -30.0, 30.0, -300.0, 300.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: right_knee_joint, bind_joint: right_knee_joint, direction: 1, offset: 2.4958, mit: [-10.0, 10.0, -30.0, 30.0, -400.0, 400.0, 0.0, 2500.0, 0.0, 60.0]}
+    - {name: right_ankle_pitch_joint, bind_joint: right_ankle_motor_up_joint, direction: 1, offset: 0.0, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+    - {name: right_ankle_roll_joint, bind_joint: right_ankle_motor_down_joint, direction: 1, offset: 0.0, mit: [-10.0, 10.0, -30.0, 30.0, -100.0, 100.0, 0.0, 1500.0, 0.0, 30.0]}
+  subscriber_options:
+  - topic: /body_drive/waist_joint_command
+    type: body_drive_joint_actuator
+    options:
+      joints: *id001
+      parallel_pairs: &id005
+      - type: waist
+        pitch: waist_pitch_joint
+        roll: waist_roll_joint
+      hal_order: true
+  - topic: /body_drive/neck_joint_command
+    type: body_drive_joint_actuator
+    options:
+      joints: *id002
+      hal_order: true
+  - topic: /body_drive/arm_joint_command
+    type: body_drive_joint_actuator
+    options:
+      joints: *id003
+      hal_order: true
+  - topic: /body_drive/leg_joint_command
+    type: body_drive_joint_actuator
+    options:
+      joints: *id004
+      parallel_pairs: &id006
+      - type: left_ankle
+        pitch: left_ankle_pitch_joint
+        roll: left_ankle_roll_joint
+      - type: right_ankle
+        pitch: right_ankle_pitch_joint
+        roll: right_ankle_roll_joint
+      hal_order: true
+  - topic: /sim/a3/reset
+    type: sim_reset_ros2
+    options: {}
+  publisher_options:
+  - topic: /body_drive/waist_joint_state
+    frequency: 500
+    executor: work_thread_pool
+    type: body_drive_joint_sensor
+    options: &id007
+      joints: *id001
+      frame_id: raise_a3_t2d5_waist_joint
+      publish_sequence: false
+      parallel_pairs: *id005
+  - topic: /body_drive/neck_joint_state
+    frequency: 500
+    executor: work_thread_pool
+    type: body_drive_joint_sensor
+    options:
+      joints: *id002
+      frame_id: raise_a3_neck_joint
+      publish_sequence: false
+  - topic: /body_drive/arm_joint_state
+    frequency: 500
+    executor: work_thread_pool
+    type: body_drive_joint_sensor
+    options: &id008
+      joints: *id003
+      frame_id: raise_a3_arm_joint
+      publish_sequence: true
+  - topic: /body_drive/leg_joint_state
+    frequency: 500
+    executor: work_thread_pool
+    type: body_drive_joint_sensor
+    options:
+      joints: *id004
+      frame_id: raise_a3_t2d5_leg_joint
+      publish_sequence: true
+      parallel_pairs: *id006
+  - topic: /body_drive/pelvis_imu/data
+    frequency: 500
+    executor: work_thread_pool
+    type: imu_sensor_ros2
+    options: &id009
+      bind_site: imu_in_pelvis
+      bind_framequat: pelvis_imu_quat
+      bind_gyro: pelvis_imu_gyro
+      bind_accelerometer: pelvis_imu_accel
+      frame_id: ''
+  - topic: /body_drive/torso_imu/data
+    frequency: 500
+    executor: work_thread_pool
+    type: imu_sensor_ros2
+    options: &id010
+      bind_site: imu_in_torso
+      bind_framequat: torso_imu_quat
+      bind_gyro: torso_imu_gyro
+      bind_accelerometer: torso_imu_accel
+      frame_id: ''
+  - topic: /sim/a3/pelvis_pose
+    frequency: 100
+    executor: work_thread_pool
+    type: pose_sensor_ros2
+    options:
+      frame_id: odom
+      bind_framepos: pelvis_framepos
+      bind_framequat: pelvis_framequat
+  - topic: /sim/a3/pelvis_twist
+    frequency: 100
+    executor: work_thread_pool
+    type: twist_sensor_ros2
+    options:
+      frame_id: odom
+      bind_linear_vel: pelvis_framelinvel
+      bind_angular_vel: pelvis_frameangvel
+  - topic: /tf
+    frequency: 100
+    executor: work_thread_pool
+    type: odometry_ros2
+    options:
+      frame_id: odom
+      child_frame_id: pelvis_link
+      bind_framepos: pelvis_framepos
+      bind_framequat: pelvis_framequat
+  - topic: /ros2/body_drive/waist_joint_state
+    frequency: 500
+    executor: work_thread_pool
+    type: body_drive_joint_sensor
+    options: *id007
+  - topic: /ros2/body_drive/arm_joint_state
+    frequency: 500
+    executor: work_thread_pool
+    type: body_drive_joint_sensor
+    options: *id008
+  - topic: /ros2/body_drive/pelvis_imu/data
+    frequency: 500
+    executor: work_thread_pool
+    type: imu_sensor_ros2
+    options: *id009
+  - topic: /ros2/body_drive/torso_imu/data
+    frequency: 500
+    executor: work_thread_pool
+    type: imu_sensor_ros2
+    options: *id010
+  - topic: /sim/a3/sole_load
+    type: touch_sensor_ros2
+    executor: work_thread_pool
+    frequency: 100
+    options:
+      names: [left, right]
+      states:
+      - - bind_site: left_sole
+          bind_touch_sensor: left_sole_load
+      - - bind_site: right_sole
+          bind_touch_sensor: right_sole_load
+  - executor: work_thread_pool
+    frequency: 500
+    topic: /hal_debug/leg_joint_state
+    type: body_drive_joint_sensor
+    options:
+      joints: *id004
+      frame_id: raise_a3_t1_leg_joint
+      publish_sequence: true
+  - executor: work_thread_pool
+    frequency: 500
+    topic: /hal_debug/leg_joint_command
+    type: motor_command_debug
+    options:
+      command_source: /body_drive/leg_joint_command
+      frame_id: a3_t2d5_debug_leg_joint_cmd
+  - executor: work_thread_pool
+    frequency: 500
+    topic: /hal_debug/waist_joint_state
+    type: body_drive_joint_sensor
+    options:
+      joints: *id001
+      frame_id: t2d5_debug_waist_joint
+      publish_sequence: false
+  - executor: work_thread_pool
+    frequency: 500
+    topic: /hal_debug/waist_joint_command
+    type: motor_command_debug
+    options:
+      command_source: /body_drive/waist_joint_command
+      frame_id: a3_t2d5_debug_waist_joint_cmd
+  wait_for_commands: false
+  headless: false
