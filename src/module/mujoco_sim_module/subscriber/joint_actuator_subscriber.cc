@@ -313,8 +313,7 @@ void BodyDriveJointActuatorSubscriber::ApplyCtrlData() {
     const auto& r = latest_targets_[pair->roll];
     const auto& pa = actuator_bind_joint_sensor_addr_vec_[pair->motor1];
     const auto& ra = actuator_bind_joint_sensor_addr_vec_[pair->motor2];
-    const std::array<parallel_pd::MotorState, 2> state{{
-        {d_->qpos[pa.pos_addr], d_->qvel[pa.vel_addr]}, {d_->qpos[ra.pos_addr], d_->qvel[ra.vel_addr]}}};
+    const std::array<parallel_pd::MotorState, 2> state{{{d_->qpos[pa.pos_addr], d_->qvel[pa.vel_addr]}, {d_->qpos[ra.pos_addr], d_->qvel[ra.vel_addr]}}};
     const std::array calibration{PairCalibration(options_.joints[pair->motor1]), PairCalibration(options_.joints[pair->motor2])};
     const bool valid = p.velocity == 0 && r.velocity == 0 && p.effort == 0 && r.effort == 0 &&
                        p.stiffness >= 0 && r.stiffness >= 0 && p.damping >= 0 && r.damping >= 0;
