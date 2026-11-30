@@ -1,0 +1,44 @@
+src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.cc
+  s_0030adba9a33a8::t_5d6ac197aff53f 316
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.0.0",
+  "base_commit_sha": "49152611350203a1363fcb4608c37c1acccfcf44",
+  "prompts": {},
+  "sessions": {
+    "s_0030adba9a33a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b65-0d89-7c40-95a1-a318c8ff82be",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhangyi <zhangyi_1357@sjtu.edu.cn>",
+      "custom_attributes": {
+        "tlab.token_usage.output_tokens": "7909",
+        "tlab.token_usage.input_tokens": "187187",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":10,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"e33ab3452d6a5b45dc7ca8397ae038a96dd2f4ca2b49fd7f79778a1d365f7d68\",\"start_ms\":1796024398545,\"end_ms\":1796024622321,\"method\":\"native_interval\"},{\"source_key\":\"76cc45af7c6d2c67f93fd72d80ea5eaa16c1c7fcf6051f4b2817dbd32583025b\",\"start_ms\":1796024707572,\"end_ms\":1796024744152,\"method\":\"native_interval\"},{\"source_key\":\"f1cd7bbd5cdf97647ddbff4ff01504dec62ced34f537a785ce4fa9fe3ac171a9\",\"start_ms\":1796030830365,\"end_ms\":1796031676501,\"method\":\"native_interval\"},{\"source_key\":\"5e33c8724f9e5771b8237006b88bd52a6b65206a385272a2b38d8e4afad19d51\",\"start_ms\":1796034520419,\"end_ms\":1796034557002,\"method\":\"native_interval\"},{\"source_key\":\"ff4c255dc2b73c81875004736b098ba5d5ac76e9ff7995aff44510d496c7343b\",\"start_ms\":1796034608509,\"end_ms\":1796034634238,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"e42a8970d950bec138851351253f0536dd3f4fd4fd1860e9c75cee42a8cbf190\",\"reason\":\"missing_boundary\",\"start_ms\":1796034673779}]}",
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.token_usage.cache_read_tokens": "1911296",
+        "tlab.session_started_at": "2026-11-30T07:40:07Z"
+      }
+    }
+  },
+  "changes": [
+    {
+      "old_path": "src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.cc",
+      "new_path": "src/module/mujoco_sim_module/subscriber/joint_actuator_subscriber.cc",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_0030adba9a33a8",
+            "lines": 1
+          }
+        ]
+      },
+      "deletions": {
+        "human": 2
+      }
+    }
+  ]
+}
