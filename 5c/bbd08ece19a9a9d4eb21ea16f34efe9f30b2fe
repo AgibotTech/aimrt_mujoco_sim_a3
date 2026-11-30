@@ -81,10 +81,10 @@ tools/generate_models.py
       },
       "human_author": "zhangyi <zhangyi_1357@sjtu.edu.cn>",
       "custom_attributes": {
-        "tlab.session_started_at": "2026-11-30T07:40:42Z",
-        "tlab.token_usage.cache_creation_tokens": "0",
-        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":11,\"state\":\"available\",\"runtime\":[{\"source_key\":\"e33ab3452d6a5b45dc7ca8397ae038a96dd2f4ca2b49fd7f79778a1d365f7d68\",\"start_ms\":1796024398545,\"end_ms\":1796024622321,\"method\":\"native_interval\"},{\"source_key\":\"76cc45af7c6d2c67f93fd72d80ea5eaa16c1c7fcf6051f4b2817dbd32583025b\",\"start_ms\":1796024707572,\"end_ms\":1796024744152,\"method\":\"native_interval\"},{\"source_key\":\"f1cd7bbd5cdf97647ddbff4ff01504dec62ced34f537a785ce4fa9fe3ac171a9\",\"start_ms\":1796030830365,\"end_ms\":1796031676501,\"method\":\"native_interval\"},{\"source_key\":\"5e33c8724f9e5771b8237006b88bd52a6b65206a385272a2b38d8e4afad19d51\",\"start_ms\":1796034520419,\"end_ms\":1796034557002,\"method\":\"native_interval\"},{\"source_key\":\"ff4c255dc2b73c81875004736b098ba5d5ac76e9ff7995aff44510d496c7343b\",\"start_ms\":1796034608509,\"end_ms\":1796034634238,\"method\":\"native_interval\"},{\"source_key\":\"e42a8970d950bec138851351253f0536dd3f4fd4fd1860e9c75cee42a8cbf190\",\"start_ms\":1796034673779,\"end_ms\":1796034748381,\"method\":\"native_interval\"}]}",
         "tlab.token_usage.cache_read_tokens": "909568",
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.session_started_at": "2026-11-30T07:40:42Z",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":12,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"e33ab3452d6a5b45dc7ca8397ae038a96dd2f4ca2b49fd7f79778a1d365f7d68\",\"start_ms\":1796024398545,\"end_ms\":1796024622321,\"method\":\"native_interval\"},{\"source_key\":\"76cc45af7c6d2c67f93fd72d80ea5eaa16c1c7fcf6051f4b2817dbd32583025b\",\"start_ms\":1796024707572,\"end_ms\":1796024744152,\"method\":\"native_interval\"},{\"source_key\":\"f1cd7bbd5cdf97647ddbff4ff01504dec62ced34f537a785ce4fa9fe3ac171a9\",\"start_ms\":1796030830365,\"end_ms\":1796031676501,\"method\":\"native_interval\"},{\"source_key\":\"5e33c8724f9e5771b8237006b88bd52a6b65206a385272a2b38d8e4afad19d51\",\"start_ms\":1796034520419,\"end_ms\":1796034557002,\"method\":\"native_interval\"},{\"source_key\":\"ff4c255dc2b73c81875004736b098ba5d5ac76e9ff7995aff44510d496c7343b\",\"start_ms\":1796034608509,\"end_ms\":1796034634238,\"method\":\"native_interval\"},{\"source_key\":\"e42a8970d950bec138851351253f0536dd3f4fd4fd1860e9c75cee42a8cbf190\",\"start_ms\":1796034673779,\"end_ms\":1796034748381,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"0303507de23a62f549b5125bfaaaf0193489f25fb26d15ffee73e754b32e8e1d\",\"reason\":\"missing_boundary\",\"start_ms\":1796034809716}]}",
         "tlab.token_usage.output_tokens": "3814",
         "tlab.token_usage.input_tokens": "34792"
       }
@@ -97,12 +97,12 @@ tools/generate_models.py
       },
       "human_author": "zhangyi <zhangyi_1357@sjtu.edu.cn>",
       "custom_attributes": {
-        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":11,\"state\":\"available\",\"runtime\":[{\"source_key\":\"d4302341eb088d933d6fb026bd6bba5fe941e7090c09f7e0289b1f763399a15a\",\"start_ms\":1795577805075,\"end_ms\":1795577842349,\"method\":\"native_interval\"},{\"source_key\":\"2c1d934849998d0faa51a7d988da553b6c191f6c7b93da6afc3803264f3df433\",\"start_ms\":1795577873824,\"end_ms\":1795577957523,\"method\":\"native_interval\"},{\"source_key\":\"73d22115b38a258a6bb938c88d80034b8c98563f00f6a6c1941190395d7d3ce9\",\"start_ms\":1795578030507,\"end_ms\":1795578258500,\"method\":\"native_interval\"},{\"source_key\":\"c72db9a742f1b68c8f05609cb8e769cd37b5322dd226c2fce5d2a323b451613c\",\"start_ms\":1795578258753,\"end_ms\":1795578339982,\"method\":\"native_interval\"},{\"source_key\":\"2b51db3d6577b7d6b44cd98089c99a0c9b0e71540bd87c020f7421c4a2742d10\",\"start_ms\":1795578439257,\"end_ms\":1795579018495,\"method\":\"native_interval\"},{\"source_key\":\"a9d049383415c5e08d9f0af0e4508efff3fcd3b41ded162ce4c43a03d756d844\",\"start_ms\":1795579364560,\"end_ms\":1795580068140,\"method\":\"native_interval\"},{\"source_key\":\"d30fe8e52d46e6c7964a8dd696ecaa41ccc610349093693af5fdf5206b1927c9\",\"start_ms\":1795607535433,\"end_ms\":1795607597485,\"method\":\"native_interval\"}]}",
-        "tlab.session_started_at": "2026-11-25T04:06:00Z",
-        "tlab.token_usage.cache_read_tokens": "13519104",
         "tlab.token_usage.output_tokens": "34085",
         "tlab.token_usage.cache_creation_tokens": "0",
-        "tlab.token_usage.input_tokens": "351791"
+        "tlab.token_usage.input_tokens": "351791",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":11,\"state\":\"available\",\"runtime\":[{\"source_key\":\"d4302341eb088d933d6fb026bd6bba5fe941e7090c09f7e0289b1f763399a15a\",\"start_ms\":1795577805075,\"end_ms\":1795577842349,\"method\":\"native_interval\"},{\"source_key\":\"2c1d934849998d0faa51a7d988da553b6c191f6c7b93da6afc3803264f3df433\",\"start_ms\":1795577873824,\"end_ms\":1795577957523,\"method\":\"native_interval\"},{\"source_key\":\"73d22115b38a258a6bb938c88d80034b8c98563f00f6a6c1941190395d7d3ce9\",\"start_ms\":1795578030507,\"end_ms\":1795578258500,\"method\":\"native_interval\"},{\"source_key\":\"c72db9a742f1b68c8f05609cb8e769cd37b5322dd226c2fce5d2a323b451613c\",\"start_ms\":1795578258753,\"end_ms\":1795578339982,\"method\":\"native_interval\"},{\"source_key\":\"2b51db3d6577b7d6b44cd98089c99a0c9b0e71540bd87c020f7421c4a2742d10\",\"start_ms\":1795578439257,\"end_ms\":1795579018495,\"method\":\"native_interval\"},{\"source_key\":\"a9d049383415c5e08d9f0af0e4508efff3fcd3b41ded162ce4c43a03d756d844\",\"start_ms\":1795579364560,\"end_ms\":1795580068140,\"method\":\"native_interval\"},{\"source_key\":\"d30fe8e52d46e6c7964a8dd696ecaa41ccc610349093693af5fdf5206b1927c9\",\"start_ms\":1795607535433,\"end_ms\":1795607597485,\"method\":\"native_interval\"}]}",
+        "tlab.token_usage.cache_read_tokens": "13519104",
+        "tlab.session_started_at": "2026-11-25T04:06:00Z"
       }
     }
   },
